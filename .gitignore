@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+data/
+smoke/
+.DS_Store
+/results/fine_tuning/smoke/
+/results/fine_tuning/reproduction*/
+/results/fine_tuning/reload*/benchmark.csv
+/results/fine_tuning/reload*/predictions.csv

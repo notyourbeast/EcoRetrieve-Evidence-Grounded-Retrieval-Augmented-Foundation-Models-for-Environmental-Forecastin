@@ -1,0 +1,12 @@
+station: Aotizhongxin
+context: 48
+horizon: 24
+train_fraction: 0.70
+validation_fraction: 0.15
+validation_origins: 50
+test_origins: 100
+stride: 24
+seed: 42
+neighbors: 5
+batch_size: 16
+model: amazon/chronos-bolt-tiny

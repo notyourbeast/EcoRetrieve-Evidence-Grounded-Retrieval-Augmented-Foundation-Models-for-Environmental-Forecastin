@@ -1,0 +1,10 @@
+method,milliseconds,origins,batch_size
+Persistence,0.009824888547882438,20,1
+Seasonal persistence,0.013333436800166965,20,1
+XGBoost,3.9106707903556526,20,1
+Chronos,8.563118852907792,20,1
+Nearest neighbors,1.3193311518989503,20,1
+Fixed fusion,9.88937912043184,20,1
+Adaptive fusion,9.931545949075371,20,1
+Adaptive fusion arithmetic,0.039858295349404216,20,1
+Fixed fusion arithmetic,0.006929115625098348,20,1

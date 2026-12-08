@@ -1,0 +1,55 @@
+{
+  "data_sha256": "b04da438b2f331ac0ffd45aebdfec0d20d2367feb5f6948c4b1f7ce1191e33c4",
+  "model_weights_sha256": "75068728d376d2bec670379eeef4bfb4d24c0cfe24d957451f8d19b447030a32",
+  "config": {
+    "station": "Aotizhongxin",
+    "context": 48,
+    "horizon": 24,
+    "train_fraction": 0.7,
+    "validation_fraction": 0.15,
+    "validation_origins": 50,
+    "test_origins": 100,
+    "stride": 24,
+    "seed": 42,
+    "neighbors": 5,
+    "batch_size": 16,
+    "model": "amazon/chronos-bolt-tiny"
+  },
+  "validation_origins": 50,
+  "test_origins": 100,
+  "split_starts": [
+    "2013-03-01T00:00:00.000000",
+    "2015-12-18T16:00:00.000000",
+    "2016-07-24T20:00:00.000000"
+  ],
+  "threshold": 187.0,
+  "fixed_alpha": 0.5,
+  "adaptive_max_weight": 0.75,
+  "distance_scale": 9.323704110195315,
+  "depth_validation_choice": 1,
+  "historical_windows": 3537,
+  "historical_array_bytes": 18392400,
+  "forecast_cache_call_seconds": 0.2760352080222219,
+  "forecast_cache_enabled": false,
+  "hardware": "macOS-15.7.1-arm64-arm-64bit-Mach-O",
+  "versions": {
+    "chronos-forecasting": "2.3.2",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "torch": "2.15.0",
+    "xgboost": "3.4.1",
+    "scikit-learn": "1.9.1"
+  },
+  "cases": {
+    "improvement": {
+      "index": 23,
+      "origin": "2016-09-16T20:00:00.000000",
+      "mae_change": -21.988402410244333
+    },
+    "degradation": {
+      "index": 89,
+      "origin": "2017-02-03T20:00:00.000000",
+      "mae_change": 23.218320644739848
+    }
+  }
+}
